@@ -12,7 +12,7 @@ v1.0.0 · **论文审稿中** · [English](README.md) · [复现说明](docs/REP
 
 ## 核心数值结果
 
-Fine 档全物理覆盖阶分解结果（网格 S2，$\Delta t = 0.001\ \mathrm{s}$，端点容差 $10^{-4}\ \mathrm{s}$，两相位；三枚来袭目标总飞行时长 $T_{\mathrm{flight}} = 191.116025\ \mathrm{s}$）：
+Fine 档全物理覆盖阶分解结果（网格 S2，$\Delta t = 0.001\ \mathrm{s}$ ，端点容差 $10^{-4}\ \mathrm{s}$，两相位；三枚来袭目标总飞行时长 $T_{\mathrm{flight}} = 191.116025\ \mathrm{s}$）：
 
 | 方案 | $T_1$ (s) | $T_2$ (s) | $T_{\ge 3}$ | $T_{\mathrm{full}}$ (s) | 占 $T_{\mathrm{flight}}$ |
 |---|---:|---:|---|---:|---:|
