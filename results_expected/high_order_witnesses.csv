@@ -1,0 +1,5 @@
+witness,solution_file,minimal_cover_order,T_k_s,T_full_s
+C3a,high_order_witnesses.json,3,0.6736875,6.23525
+C3b,high_order_witnesses.json,3,0.7121875,6.223875
+C4,high_order_witnesses.json,4,0.5361875,3.494681772
+C5,high_order_witnesses.json,5,0.032875,3.12984375

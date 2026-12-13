@@ -1,0 +1,4 @@
+group,n,staged_median_s,direct_median_s,gain_s,staged_hits,direct_hits
+all,8,49.557,49.204,0.353,6,4
+warm,4,50.008,49.886,0.123,4,4
+cold,4,31.795,30.963,0.832,2,0

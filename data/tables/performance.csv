@@ -1,0 +1,10 @@
+stage,case,tier,records,stored_MB,compressed_MB,evaluations,wall_s,reported_s_per_eval
+scan,,,323424,26.22,20.41,6107995,52.92,
+pool,,,25000,4.46,,,120.96,
+assembly,,,,,,65329,2.18,0.0000329
+evaluation,P1,FAST,,,,1,0.031,0.031
+evaluation,P1,S1,,,,1,0.112,0.112
+evaluation,P1,Fine,,,,1,0.625,0.625
+evaluation,P0,FAST,,,,1,0.045,0.045
+evaluation,P0,S1,,,,1,0.108,0.108
+evaluation,P0,Fine,,,,1,0.571,0.571

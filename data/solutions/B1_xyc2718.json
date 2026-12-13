@@ -1,0 +1,184 @@
+{
+ "schema": "tsa.solution.v1",
+ "id": "B1",
+ "label": "public baseline candidate B1",
+ "source_repository": "https://github.com/xyc2718/CUMCM_2025A_UAV_Smoke_Screen_Strategy",
+ "source_commit": "44e4d82b3cb9d1cf6dcf46fbee2bb029555ea443",
+ "source_author": "xyc2718",
+ "scenario_ref": "configs/problem_params.json",
+ "decision_vector": [
+  6.996944432846,
+  -112.472520252033,
+  88.092587415414,
+  -131.579039486689,
+  116.917020957219,
+  104.484334194767,
+  83.732453995861,
+  100.384959410527,
+  140.0,
+  137.145986159995,
+  0.141205220359,
+  8.027679490808,
+  9.027680043012,
+  10.452226172753,
+  26.597480713785,
+  30.466529511703,
+  32.104390618508,
+  3.437370947052,
+  5.339475829829,
+  12.08771159078,
+  13.08771159078,
+  19.508268320788,
+  0.794759783647,
+  4.810578282937,
+  4.222884145269,
+  7.138364727228,
+  4.125616442108,
+  1.984686639584,
+  3e-12,
+  12.236064730325,
+  13.218990439501,
+  1.125672693569,
+  0.0,
+  0.000172906653
+ ],
+ "decision_vector_layout": [
+  "theta_deg[platforms in file order]",
+  "v_mps[platforms in file order]",
+  "t_d_s[bombs sorted by (platform, index)]",
+  "t_f_s[bombs sorted by (platform, index)]"
+ ],
+ "uavs": [
+  {
+   "id": "FY1",
+   "start_m": [
+    17800,
+    0,
+    1800
+   ],
+   "theta_deg": 6.996944432846,
+   "v_mps": 104.484334194767
+  },
+  {
+   "id": "FY2",
+   "start_m": [
+    12000,
+    1400,
+    1400
+   ],
+   "theta_deg": -112.472520252033,
+   "v_mps": 83.732453995861
+  },
+  {
+   "id": "FY3",
+   "start_m": [
+    6000,
+    -3000,
+    700
+   ],
+   "theta_deg": 88.092587415414,
+   "v_mps": 100.384959410527
+  },
+  {
+   "id": "FY4",
+   "start_m": [
+    11000,
+    2000,
+    1800
+   ],
+   "theta_deg": -131.579039486689,
+   "v_mps": 140.0
+  },
+  {
+   "id": "FY5",
+   "start_m": [
+    13000,
+    -2000,
+    1300
+   ],
+   "theta_deg": 116.917020957219,
+   "v_mps": 137.145986159995
+  }
+ ],
+ "bombs": [
+  {
+   "uav": "FY1",
+   "index": 1,
+   "t_d": 0.141205220359,
+   "t_f": 0.794759783647
+  },
+  {
+   "uav": "FY2",
+   "index": 1,
+   "t_d": 8.027679490808,
+   "t_f": 4.810578282937
+  },
+  {
+   "uav": "FY2",
+   "index": 2,
+   "t_d": 9.027680043012,
+   "t_f": 4.222884145269
+  },
+  {
+   "uav": "FY2",
+   "index": 3,
+   "t_d": 10.452226172753,
+   "t_f": 7.138364727228
+  },
+  {
+   "uav": "FY3",
+   "index": 1,
+   "t_d": 26.597480713785,
+   "t_f": 4.125616442108
+  },
+  {
+   "uav": "FY3",
+   "index": 2,
+   "t_d": 30.466529511703,
+   "t_f": 1.984686639584
+  },
+  {
+   "uav": "FY3",
+   "index": 3,
+   "t_d": 32.104390618508,
+   "t_f": 3e-12
+  },
+  {
+   "uav": "FY4",
+   "index": 2,
+   "t_d": 3.437370947052,
+   "t_f": 12.236064730325
+  },
+  {
+   "uav": "FY4",
+   "index": 3,
+   "t_d": 5.339475829829,
+   "t_f": 13.218990439501
+  },
+  {
+   "uav": "FY5",
+   "index": 1,
+   "t_d": 12.08771159078,
+   "t_f": 1.125672693569
+  },
+  {
+   "uav": "FY5",
+   "index": 2,
+   "t_d": 13.08771159078,
+   "t_f": 0.0
+  },
+  {
+   "uav": "FY5",
+   "index": 3,
+   "t_d": 19.508268320788,
+   "t_f": 0.000172906653
+  }
+ ],
+ "provenance": {
+  "source_plan_file": "verify_input.csv",
+  "source_plan_sha256": "949f0a27846c7490fabdf138e621f2591ca74e156ad5e37b2d17dd95c4cf8734",
+  "third_party_source_bundled": false
+ },
+ "note": "12-bomb feasible subset: three of the 15 original bombs have zero contribution under the finite-segment kernel",
+ "decision_vector_dimension": 34
+}

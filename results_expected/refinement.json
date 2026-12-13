@@ -1,0 +1,61 @@
+{
+ "schema": "tsa.refinement_expected.v1",
+ "note": "Physical refinement stages applied to the plan assembled from the shipped pool (hierarchical multi-start, 65,329 joint evaluations). L0 is the analytic first-order union; L3 adds the full-surface minimum-cover-order search; L4 re-evaluates at tighter configurations. Values are measured from the shipped plan and asserted by --full.",
+ "assembled_plan_seed_order": null,
+ "assembled_plan_index": [
+  2478,
+  1329,
+  1481,
+  860,
+  1546
+ ],
+ "stages": [
+  {
+   "key": "analytic",
+   "label": "L0 analytic single-ball model",
+   "tier": "fine",
+   "T1_s": 46.050554687,
+   "T2_s": 0.0,
+   "T_incons_s": 0.0,
+   "T_full_s": 46.050554687,
+   "note": "single-ball analytic windows summed; no multi-ball order search",
+   "adds": "union of analytic single-ball windows at the refined point; no multi-ball order search"
+  },
+  {
+   "key": "full-orders",
+   "label": "L3 full-surface cover-order evaluation",
+   "tier": "fine",
+   "T1_s": 46.0506875,
+   "T2_s": 0.5921875,
+   "T_incons_s": 6.25e-05,
+   "T_full_s": 46.6429375,
+   "adds": "same refined plan, objective switched to the minimum-cover-order criterion on the whole surface"
+  },
+  {
+   "key": "medium",
+   "label": "L4 tighter discretisation, same plan",
+   "tier": "medium",
+   "T1_s": 46.050546875,
+   "T2_s": 0.592578125,
+   "T_incons_s": 7.8125e-05,
+   "T_full_s": 46.643203125,
+   "adds": "discretisation only; decision vector unchanged"
+  },
+  {
+   "key": "ultra-fine",
+   "label": "L4 tightest discretisation, same plan",
+   "tier": "ultra-fine",
+   "T1_s": 46.05065625,
+   "T2_s": 0.5921875,
+   "T_incons_s": 1.5625e-05,
+   "T_full_s": 46.642859375,
+   "adds": "discretisation only; decision vector unchanged"
+  }
+ ],
+ "claim_scope": "Step 3a refines the 40-dimensional decision vector by coordinate ascent on the physical objective: 136 solver evaluations, one accepted step, T_full 46.603750 -> 46.643750 s. The stage table below is then measured AT the refined point and shows what each objective measures; only step 3a changes parameters.",
+ "steps": 160,
+ "tier": "fast",
+ "seed": 4,
+ "search_note": "Coordinate ascent over the 40 decision variables at the FAST tier, with a halving step schedule; a step is kept only on a strict improvement of T_full. The expected-value stages below are re-measured at the refined point.",
+ "refinement_gain_s": 0.04
+}

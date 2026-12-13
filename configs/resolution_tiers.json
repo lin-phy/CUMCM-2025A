@@ -1,0 +1,98 @@
+{
+ "schema": "tsa.resolution_tiers.v1",
+ "note": "Mesh tier names, cell counts and time steps are the ones hardwired in the solver; tier names alone do not determine dt, endpoint tolerance or phase count. Each published value states the full configuration it was produced with.",
+ "mesh_tiers": {
+  "F0": {
+   "n_phi": 48,
+   "n_z": 4,
+   "n_r": 3,
+   "n_d": 48,
+   "vertices": 530,
+   "cells": 480,
+   "probes": 1010,
+   "distinct_points": 914,
+   "cell_probe_refs": 2304
+  },
+  "S0": {
+   "n_phi": 96,
+   "n_z": 8,
+   "n_r": 4,
+   "n_d": 96,
+   "vertices": 1634,
+   "cells": 1536,
+   "probes": 3170,
+   "distinct_points": 2978,
+   "cell_probe_refs": 7488
+  },
+  "S1": {
+   "n_phi": 192,
+   "n_z": 16,
+   "n_r": 6,
+   "n_d": 192,
+   "vertices": 5570,
+   "cells": 5376,
+   "probes": 10946,
+   "distinct_points": 10562,
+   "cell_probe_refs": 26496
+  },
+  "S2": {
+   "n_phi": 288,
+   "n_z": 24,
+   "n_r": 8,
+   "n_d": 288,
+   "vertices": 11810,
+   "cells": 11520,
+   "probes": 23330,
+   "distinct_points": 22754,
+   "cell_probe_refs": 57024
+  }
+ },
+ "evaluation_configs": {
+  "fast": {
+   "mesh": "F0",
+   "dt_s": 0.02,
+   "eps_t_s": 0.002,
+   "phases": 2,
+   "purpose": "search ranking"
+  },
+  "coarse": {
+   "mesh": "F0",
+   "dt_s": 0.02,
+   "eps_t_s": 0.0001,
+   "phases": 2,
+   "purpose": "convergence ladder step 1"
+  },
+  "medium": {
+   "mesh": "S1",
+   "dt_s": 0.02,
+   "eps_t_s": 0.0001,
+   "phases": 2,
+   "purpose": "convergence ladder step 2"
+  },
+  "fine-wide": {
+   "mesh": "S2",
+   "dt_s": 0.005,
+   "eps_t_s": 0.0001,
+   "phases": 2,
+   "purpose": "convergence ladder step 3"
+  },
+  "fine": {
+   "mesh": "S2",
+   "dt_s": 0.001,
+   "eps_t_s": 0.0001,
+   "phases": 2,
+   "purpose": "primary reported tier"
+  },
+  "ultra-fine": {
+   "mesh": "S2",
+   "dt_s": 0.001,
+   "eps_t_s": 2e-05,
+   "phases": 4,
+   "purpose": "saturation check"
+  }
+ },
+ "notes": {
+  "fine-wide": "Same mesh as fine with a 5x coarser time step; reported separately because the convergence table lists it as its own row.",
+  "ultra-fine": "Tightens the time step, the endpoint tolerance and the phase count together, so its difference from fine cannot be attributed to the mesh alone."
+ }
+}

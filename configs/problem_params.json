@@ -1,0 +1,120 @@
+{
+ "schema": "tsa.problem_params.v1",
+ "note": "Single physical scenario shared by every published solution file. All geometry in metres, all times in seconds.",
+ "gravity_mps2": 9.8,
+ "cloud_radius_m": 10.0,
+ "cloud_sink_speed_mps": 3.0,
+ "cloud_effective_s": 20.0,
+ "target": {
+  "center_m": [
+   0.0,
+   200.0,
+   0.0
+  ],
+  "radius_m": 7.0,
+  "height_m": 10.0
+ },
+ "missile_speed_mps": 300.0,
+ "aim_point_m": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "missiles": [
+  {
+   "id": "M1",
+   "start_m": [
+    20000.0,
+    0.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "M2",
+   "start_m": [
+    19000.0,
+    600.0,
+    2100.0
+   ]
+  },
+  {
+   "id": "M3",
+   "start_m": [
+    18000.0,
+    -600.0,
+    1900.0
+   ]
+  }
+ ],
+ "flight_time_s": {
+  "M1": 66.999171,
+  "M2": 63.750381,
+  "M3": 60.366473
+ },
+ "total_flight_time_s": 191.116025,
+ "platforms": [
+  {
+   "id": "FY1",
+   "start_m": [
+    17800.0,
+    0.0,
+    1800.0
+   ]
+  },
+  {
+   "id": "FY2",
+   "start_m": [
+    12000.0,
+    1400.0,
+    1400.0
+   ]
+  },
+  {
+   "id": "FY3",
+   "start_m": [
+    6000.0,
+    -3000.0,
+    700.0
+   ]
+  },
+  {
+   "id": "FY4",
+   "start_m": [
+    11000.0,
+    2000.0,
+    1800.0
+   ]
+  },
+  {
+   "id": "FY5",
+   "start_m": [
+    13000.0,
+    -2000.0,
+    1300.0
+   ]
+  }
+ ],
+ "hard_constraints": {
+  "speed_mps": [
+   70.0,
+   140.0
+  ],
+  "min_same_platform_drop_interval_s": 1.0,
+  "max_bombs_per_platform": 3,
+  "fuse_delay_s": {
+   "min": 0.0
+  },
+  "cloud_centre_min_altitude_m": 70.0
+ },
+ "decision_vector": {
+  "dimension": 40,
+  "layout": [
+   "theta_deg[FY1..FY5]",
+   "v_mps[FY1..FY5]",
+   "t_d_s[FY1#1..FY5#3]",
+   "t_f_s[FY1#1..FY5#3]"
+  ],
+  "heading_convention": "degrees, 0 deg along +x, counter-clockwise positive about +z"
+ },
+ "flight_time_note": "Per-missile flight times are published to 6 decimals; the published total 191.116025 s is the sum of those rounded values."
+}

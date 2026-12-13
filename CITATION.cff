@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to this software or its reproducible benchmark results, please cite it using the metadata below."
+title: CUMCM-2025A
+version: 1.0.0
+type: software
+authors:
+  - name: 25A Research Team
+contact:
+  - name: LinPhy
+    email: lin_phy@foxmail.com
+repository-code: "https://github.com/lin-phy/CUMCM-2025A"
+license: GPL-3.0-only
+abstract: >-
+  Reference implementation, physical cover-order solver, hierarchical
+  optimization scripts, 40-dimensional deployment solutions, archived
+  experiment records, and figure plotting routines for the post-contest
+  study of cover-order decomposition and hierarchical optimization in
+  2025 CUMCM Problem A.

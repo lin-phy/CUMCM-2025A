@@ -1,0 +1,869 @@
+{
+ "C3a": {
+  "schema": "tsa.witness.v1",
+  "id": "C3a",
+  "minimal_cover_order": 3,
+  "label": "three-ball minimal cover witness, quasi-coaxial depth stratification",
+  "scenario_ref": "configs/problem_params.json",
+  "decision_vector": [
+   180.0,
+   240.4484609008918,
+   180.0,
+   277.89017175942683,
+   130.37057794687578,
+   70.0,
+   138.33145568387368,
+   70.0,
+   138.5971394297665,
+   138.27970525775314,
+   6.960076517191563,
+   7.960076517191563,
+   8.960076517191563,
+   4.027138157766744,
+   10.02491057904172,
+   11.02491057904172,
+   14.411065809723183,
+   15.411065809723183,
+   16.411065809723183,
+   2.7406443978456103,
+   7.710076517191563,
+   8.710076517191563,
+   13.635182596156273,
+   14.635182596156273,
+   15.635182596156273,
+   18.789923482808437,
+   18.539923482808437,
+   18.289923482808437,
+   7.204520244018147,
+   16.47508942095828,
+   16.22508942095828,
+   11.338934190276817,
+   11.088934190276817,
+   10.838934190276817,
+   11.604118475117343,
+   18.789923482808437,
+   18.539923482808437,
+   5.722876449755514,
+   11.864817403843727,
+   11.614817403843727
+  ],
+  "decision_vector_layout": [
+   "theta_deg[platforms in file order]",
+   "v_mps[platforms in file order]",
+   "t_d_s[bombs sorted by (platform, index)]",
+   "t_f_s[bombs sorted by (platform, index)]"
+  ],
+  "uavs": [
+   {
+    "id": "FY1",
+    "start_m": [
+     17800.0,
+     0.0,
+     1800.0
+    ],
+    "theta_deg": 180.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY2",
+    "start_m": [
+     12000.0,
+     1400.0,
+     1400.0
+    ],
+    "theta_deg": 240.4484609008918,
+    "v_mps": 138.33145568387368
+   },
+   {
+    "id": "FY3",
+    "start_m": [
+     6000.0,
+     -3000.0,
+     700.0
+    ],
+    "theta_deg": 180.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY4",
+    "start_m": [
+     11000.0,
+     2000.0,
+     1800.0
+    ],
+    "theta_deg": 277.89017175942683,
+    "v_mps": 138.5971394297665
+   },
+   {
+    "id": "FY5",
+    "start_m": [
+     13000.0,
+     -2000.0,
+     1300.0
+    ],
+    "theta_deg": 130.37057794687578,
+    "v_mps": 138.27970525775314
+   }
+  ],
+  "bombs": [
+   {
+    "uav": "FY1",
+    "index": 1,
+    "t_d": 6.960076517191563,
+    "t_f": 18.789923482808437
+   },
+   {
+    "uav": "FY1",
+    "index": 2,
+    "t_d": 7.960076517191563,
+    "t_f": 18.539923482808437
+   },
+   {
+    "uav": "FY1",
+    "index": 3,
+    "t_d": 8.960076517191563,
+    "t_f": 18.289923482808437
+   },
+   {
+    "uav": "FY2",
+    "index": 1,
+    "t_d": 4.027138157766744,
+    "t_f": 7.204520244018147
+   },
+   {
+    "uav": "FY2",
+    "index": 2,
+    "t_d": 10.02491057904172,
+    "t_f": 16.47508942095828
+   },
+   {
+    "uav": "FY2",
+    "index": 3,
+    "t_d": 11.02491057904172,
+    "t_f": 16.22508942095828
+   },
+   {
+    "uav": "FY3",
+    "index": 1,
+    "t_d": 14.411065809723183,
+    "t_f": 11.338934190276817
+   },
+   {
+    "uav": "FY3",
+    "index": 2,
+    "t_d": 15.411065809723183,
+    "t_f": 11.088934190276817
+   },
+   {
+    "uav": "FY3",
+    "index": 3,
+    "t_d": 16.411065809723183,
+    "t_f": 10.838934190276817
+   },
+   {
+    "uav": "FY4",
+    "index": 1,
+    "t_d": 2.7406443978456103,
+    "t_f": 11.604118475117343
+   },
+   {
+    "uav": "FY4",
+    "index": 2,
+    "t_d": 7.710076517191563,
+    "t_f": 18.789923482808437
+   },
+   {
+    "uav": "FY4",
+    "index": 3,
+    "t_d": 8.710076517191563,
+    "t_f": 18.539923482808437
+   },
+   {
+    "uav": "FY5",
+    "index": 1,
+    "t_d": 13.635182596156273,
+    "t_f": 5.722876449755514
+   },
+   {
+    "uav": "FY5",
+    "index": 2,
+    "t_d": 14.635182596156273,
+    "t_f": 11.864817403843727
+   },
+   {
+    "uav": "FY5",
+    "index": 3,
+    "t_d": 15.635182596156273,
+    "t_f": 11.614817403843727
+   }
+  ],
+  "provenance": {
+   "source_plan_file": "plan_w05.txt",
+   "source_plan_sha256": "de98a346ed7ce947986802f1f0efacc2e746ecc285edee1bd99433e8fa1d6d9f"
+  },
+  "evaluation_tier": "fine",
+  "note": "Independent witness configuration. T_full of one witness is NOT comparable with, and must not be added to, any other witness or main-scheme value.",
+  "decision_vector_dimension": 40,
+  "witness_check": {
+   "time_s": 19.99378125,
+   "minimal_cover_order": 3,
+   "subset_bomb_indices": [
+    3,
+    9,
+    12
+   ],
+   "meaning": "At this instant the listed balls are a minimum cover of the target surface: together they cover it, and every proper subset fails."
+  }
+ },
+ "C3b": {
+  "schema": "tsa.witness.v1",
+  "id": "C3b",
+  "minimal_cover_order": 3,
+  "label": "three-ball minimal cover witness, widest third-order window",
+  "scenario_ref": "configs/problem_params.json",
+  "decision_vector": [
+   180.0,
+   240.77964366378703,
+   180.0,
+   278.27363182719165,
+   129.98816399005682,
+   70.0,
+   137.74060690994887,
+   70.0,
+   138.24328500874782,
+   137.93146792315602,
+   6.960076517191563,
+   7.960076517191563,
+   8.960076517191563,
+   4.053031377832253,
+   10.02491057904172,
+   11.02491057904172,
+   14.411065809723183,
+   15.411065809723183,
+   16.411065809723183,
+   2.803462749333095,
+   7.710076517191563,
+   8.710076517191563,
+   13.6188728751215,
+   14.6188728751215,
+   15.6188728751215,
+   18.789923482808437,
+   18.539923482808437,
+   18.289923482808437,
+   7.191449381683059,
+   16.47508942095828,
+   16.22508942095828,
+   11.338934190276817,
+   11.088934190276817,
+   10.838934190276817,
+   11.593474873331342,
+   18.789923482808437,
+   18.539923482808437,
+   5.675802325649241,
+   11.8811271248785,
+   11.6311271248785
+  ],
+  "decision_vector_layout": [
+   "theta_deg[platforms in file order]",
+   "v_mps[platforms in file order]",
+   "t_d_s[bombs sorted by (platform, index)]",
+   "t_f_s[bombs sorted by (platform, index)]"
+  ],
+  "uavs": [
+   {
+    "id": "FY1",
+    "start_m": [
+     17800.0,
+     0.0,
+     1800.0
+    ],
+    "theta_deg": 180.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY2",
+    "start_m": [
+     12000.0,
+     1400.0,
+     1400.0
+    ],
+    "theta_deg": 240.77964366378703,
+    "v_mps": 137.74060690994887
+   },
+   {
+    "id": "FY3",
+    "start_m": [
+     6000.0,
+     -3000.0,
+     700.0
+    ],
+    "theta_deg": 180.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY4",
+    "start_m": [
+     11000.0,
+     2000.0,
+     1800.0
+    ],
+    "theta_deg": 278.27363182719165,
+    "v_mps": 138.24328500874782
+   },
+   {
+    "id": "FY5",
+    "start_m": [
+     13000.0,
+     -2000.0,
+     1300.0
+    ],
+    "theta_deg": 129.98816399005682,
+    "v_mps": 137.93146792315602
+   }
+  ],
+  "bombs": [
+   {
+    "uav": "FY1",
+    "index": 1,
+    "t_d": 6.960076517191563,
+    "t_f": 18.789923482808437
+   },
+   {
+    "uav": "FY1",
+    "index": 2,
+    "t_d": 7.960076517191563,
+    "t_f": 18.539923482808437
+   },
+   {
+    "uav": "FY1",
+    "index": 3,
+    "t_d": 8.960076517191563,
+    "t_f": 18.289923482808437
+   },
+   {
+    "uav": "FY2",
+    "index": 1,
+    "t_d": 4.053031377832253,
+    "t_f": 7.191449381683059
+   },
+   {
+    "uav": "FY2",
+    "index": 2,
+    "t_d": 10.02491057904172,
+    "t_f": 16.47508942095828
+   },
+   {
+    "uav": "FY2",
+    "index": 3,
+    "t_d": 11.02491057904172,
+    "t_f": 16.22508942095828
+   },
+   {
+    "uav": "FY3",
+    "index": 1,
+    "t_d": 14.411065809723183,
+    "t_f": 11.338934190276817
+   },
+   {
+    "uav": "FY3",
+    "index": 2,
+    "t_d": 15.411065809723183,
+    "t_f": 11.088934190276817
+   },
+   {
+    "uav": "FY3",
+    "index": 3,
+    "t_d": 16.411065809723183,
+    "t_f": 10.838934190276817
+   },
+   {
+    "uav": "FY4",
+    "index": 1,
+    "t_d": 2.803462749333095,
+    "t_f": 11.593474873331342
+   },
+   {
+    "uav": "FY4",
+    "index": 2,
+    "t_d": 7.710076517191563,
+    "t_f": 18.789923482808437
+   },
+   {
+    "uav": "FY4",
+    "index": 3,
+    "t_d": 8.710076517191563,
+    "t_f": 18.539923482808437
+   },
+   {
+    "uav": "FY5",
+    "index": 1,
+    "t_d": 13.6188728751215,
+    "t_f": 5.675802325649241
+   },
+   {
+    "uav": "FY5",
+    "index": 2,
+    "t_d": 14.6188728751215,
+    "t_f": 11.8811271248785
+   },
+   {
+    "uav": "FY5",
+    "index": 3,
+    "t_d": 15.6188728751215,
+    "t_f": 11.6311271248785
+   }
+  ],
+  "provenance": {
+   "source_plan_file": "plan_w03c.txt",
+   "source_plan_sha256": "1f8ba4020bfddae9276addd19c01569eac5718c5882d7b4ad141724b64c447da"
+  },
+  "evaluation_tier": "fine",
+  "note": "Independent witness configuration. T_full of one witness is NOT comparable with, and must not be added to, any other witness or main-scheme value.",
+  "decision_vector_dimension": 40,
+  "witness_check": {
+   "time_s": 19.99996875,
+   "minimal_cover_order": 3,
+   "subset_bomb_indices": [
+    3,
+    9,
+    12
+   ],
+   "meaning": "At this instant the listed balls are a minimum cover of the target surface: together they cover it, and every proper subset fails."
+  }
+ },
+ "C4": {
+  "schema": "tsa.witness.v1",
+  "id": "C4",
+  "minimal_cover_order": 4,
+  "label": "four-ball minimal cover witness, axial depth layering across four platforms",
+  "scenario_ref": "configs/problem_params.json",
+  "decision_vector": [
+   0.0,
+   202.097879083,
+   114.572760342,
+   219.641505851,
+   144.341653807,
+   70.0,
+   139.989082713,
+   139.989139773,
+   139.986707538,
+   139.988564055,
+   0.0,
+   1.0,
+   2.0,
+   15.0162648089017,
+   16.0162648089017,
+   17.0162648089017,
+   17.7382452614865,
+   20.4917220545929,
+   21.4917220545929,
+   8.13243395624736,
+   10.1701566105071,
+   11.1701566105071,
+   17.4633665967639,
+   18.4633665967639,
+   19.4633665967639,
+   2.9995,
+   2.4995,
+   1.9995,
+   10.4885046097015,
+   15.4568723571592,
+   14.9568723571592,
+   6.83404992903381,
+   7.51304736401034,
+   7.01304736401034,
+   13.7200266379654,
+   17.8346128080962,
+   17.3346128080962,
+   7.59399471306307,
+   11.2277780342203,
+   10.7277780342203
+  ],
+  "decision_vector_layout": [
+   "theta_deg[platforms in file order]",
+   "v_mps[platforms in file order]",
+   "t_d_s[bombs sorted by (platform, index)]",
+   "t_f_s[bombs sorted by (platform, index)]"
+  ],
+  "uavs": [
+   {
+    "id": "FY1",
+    "start_m": [
+     17800.0,
+     0.0,
+     1800.0
+    ],
+    "theta_deg": 0.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY2",
+    "start_m": [
+     12000.0,
+     1400.0,
+     1400.0
+    ],
+    "theta_deg": 202.097879083,
+    "v_mps": 139.989082713
+   },
+   {
+    "id": "FY3",
+    "start_m": [
+     6000.0,
+     -3000.0,
+     700.0
+    ],
+    "theta_deg": 114.572760342,
+    "v_mps": 139.989139773
+   },
+   {
+    "id": "FY4",
+    "start_m": [
+     11000.0,
+     2000.0,
+     1800.0
+    ],
+    "theta_deg": 219.641505851,
+    "v_mps": 139.986707538
+   },
+   {
+    "id": "FY5",
+    "start_m": [
+     13000.0,
+     -2000.0,
+     1300.0
+    ],
+    "theta_deg": 144.341653807,
+    "v_mps": 139.988564055
+   }
+  ],
+  "bombs": [
+   {
+    "uav": "FY1",
+    "index": 1,
+    "t_d": 0.0,
+    "t_f": 2.9995
+   },
+   {
+    "uav": "FY1",
+    "index": 2,
+    "t_d": 1.0,
+    "t_f": 2.4995
+   },
+   {
+    "uav": "FY1",
+    "index": 3,
+    "t_d": 2.0,
+    "t_f": 1.9995
+   },
+   {
+    "uav": "FY2",
+    "index": 1,
+    "t_d": 15.0162648089017,
+    "t_f": 10.4885046097015
+   },
+   {
+    "uav": "FY2",
+    "index": 2,
+    "t_d": 16.0162648089017,
+    "t_f": 15.4568723571592
+   },
+   {
+    "uav": "FY2",
+    "index": 3,
+    "t_d": 17.0162648089017,
+    "t_f": 14.9568723571592
+   },
+   {
+    "uav": "FY3",
+    "index": 1,
+    "t_d": 17.7382452614865,
+    "t_f": 6.83404992903381
+   },
+   {
+    "uav": "FY3",
+    "index": 2,
+    "t_d": 20.4917220545929,
+    "t_f": 7.51304736401034
+   },
+   {
+    "uav": "FY3",
+    "index": 3,
+    "t_d": 21.4917220545929,
+    "t_f": 7.01304736401034
+   },
+   {
+    "uav": "FY4",
+    "index": 1,
+    "t_d": 8.13243395624736,
+    "t_f": 13.7200266379654
+   },
+   {
+    "uav": "FY4",
+    "index": 2,
+    "t_d": 10.1701566105071,
+    "t_f": 17.8346128080962
+   },
+   {
+    "uav": "FY4",
+    "index": 3,
+    "t_d": 11.1701566105071,
+    "t_f": 17.3346128080962
+   },
+   {
+    "uav": "FY5",
+    "index": 1,
+    "t_d": 17.4633665967639,
+    "t_f": 7.59399471306307
+   },
+   {
+    "uav": "FY5",
+    "index": 2,
+    "t_d": 18.4633665967639,
+    "t_f": 11.2277780342203
+   },
+   {
+    "uav": "FY5",
+    "index": 3,
+    "t_d": 19.4633665967639,
+    "t_f": 10.7277780342203
+   }
+  ],
+  "provenance": {
+   "source_plan_file": "k04_best.txt",
+   "source_plan_sha256": "0cb8f25ebf30f33c665266293b6a74852c0f285033b67b3e2358b57619160fb9"
+  },
+  "evaluation_tier": "fine",
+  "note": "Independent witness configuration. T_full of one witness is NOT comparable with, and must not be added to, any other witness or main-scheme value.",
+  "decision_vector_dimension": 40,
+  "witness_check": {
+   "time_s": 25.77421875,
+   "minimal_cover_order": 4,
+   "subset_bomb_indices": [
+    3,
+    6,
+    9,
+    12
+   ],
+   "meaning": "At this instant the listed balls are a minimum cover of the target surface: together they cover it, and every proper subset fails."
+  }
+ },
+ "C5": {
+  "schema": "tsa.witness.v1",
+  "id": "C5",
+  "minimal_cover_order": 5,
+  "label": "five-ball minimal cover witness, dual-ball angular-prism separation on FY3",
+  "scenario_ref": "configs/problem_params.json",
+  "decision_vector": [
+   0.0,
+   202.53920466958212,
+   73.07370686281394,
+   210.51490762484138,
+   151.59520123620118,
+   70.0,
+   106.10340612639634,
+   96.09902475618905,
+   113.52813155607222,
+   125.26004920971769,
+   34.70452442586792,
+   35.70452442586792,
+   36.70452442586792,
+   23.570740882139376,
+   34.90452442586792,
+   35.90452442586792,
+   31.614073622056218,
+   32.61535998883651,
+   35.10452442586792,
+   19.50374246038052,
+   34.90452442586792,
+   35.90452442586792,
+   25.202271926244887,
+   34.90452442586792,
+   35.90452442586792,
+   0.0,
+   0.0,
+   0.0,
+   10.31833788755305,
+   0.0,
+   0.0,
+   1.6793208367054218,
+   0.5456017378018403,
+   0.0,
+   14.43625753961948,
+   0.0,
+   0.0,
+   8.737728073755111,
+   0.0,
+   0.0
+  ],
+  "decision_vector_layout": [
+   "theta_deg[platforms in file order]",
+   "v_mps[platforms in file order]",
+   "t_d_s[bombs sorted by (platform, index)]",
+   "t_f_s[bombs sorted by (platform, index)]"
+  ],
+  "uavs": [
+   {
+    "id": "FY1",
+    "start_m": [
+     17800.0,
+     0.0,
+     1800.0
+    ],
+    "theta_deg": 0.0,
+    "v_mps": 70.0
+   },
+   {
+    "id": "FY2",
+    "start_m": [
+     12000.0,
+     1400.0,
+     1400.0
+    ],
+    "theta_deg": 202.53920466958212,
+    "v_mps": 106.10340612639634
+   },
+   {
+    "id": "FY3",
+    "start_m": [
+     6000.0,
+     -3000.0,
+     700.0
+    ],
+    "theta_deg": 73.07370686281394,
+    "v_mps": 96.09902475618905
+   },
+   {
+    "id": "FY4",
+    "start_m": [
+     11000.0,
+     2000.0,
+     1800.0
+    ],
+    "theta_deg": 210.51490762484138,
+    "v_mps": 113.52813155607222
+   },
+   {
+    "id": "FY5",
+    "start_m": [
+     13000.0,
+     -2000.0,
+     1300.0
+    ],
+    "theta_deg": 151.59520123620118,
+    "v_mps": 125.26004920971769
+   }
+  ],
+  "bombs": [
+   {
+    "uav": "FY1",
+    "index": 1,
+    "t_d": 34.70452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY1",
+    "index": 2,
+    "t_d": 35.70452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY1",
+    "index": 3,
+    "t_d": 36.70452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY2",
+    "index": 1,
+    "t_d": 23.570740882139376,
+    "t_f": 10.31833788755305
+   },
+   {
+    "uav": "FY2",
+    "index": 2,
+    "t_d": 34.90452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY2",
+    "index": 3,
+    "t_d": 35.90452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY3",
+    "index": 1,
+    "t_d": 31.614073622056218,
+    "t_f": 1.6793208367054218
+   },
+   {
+    "uav": "FY3",
+    "index": 2,
+    "t_d": 32.61535998883651,
+    "t_f": 0.5456017378018403
+   },
+   {
+    "uav": "FY3",
+    "index": 3,
+    "t_d": 35.10452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY4",
+    "index": 1,
+    "t_d": 19.50374246038052,
+    "t_f": 14.43625753961948
+   },
+   {
+    "uav": "FY4",
+    "index": 2,
+    "t_d": 34.90452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY4",
+    "index": 3,
+    "t_d": 35.90452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY5",
+    "index": 1,
+    "t_d": 25.202271926244887,
+    "t_f": 8.737728073755111
+   },
+   {
+    "uav": "FY5",
+    "index": 2,
+    "t_d": 34.90452442586792,
+    "t_f": 0.0
+   },
+   {
+    "uav": "FY5",
+    "index": 3,
+    "t_d": 35.90452442586792,
+    "t_f": 0.0
+   }
+  ],
+  "provenance": {
+   "source_plan_file": "best34_shift.txt",
+   "source_plan_sha256": "8f5041f1352f14204514b47ba85ae76f55cba98e748982863e3db7f9900f2bd5"
+  },
+  "evaluation_tier": "fine",
+  "note": "Independent witness configuration. T_full of one witness is NOT comparable with, and must not be added to, any other witness or main-scheme value.",
+  "decision_vector_dimension": 40,
+  "witness_check": {
+   "time_s": 33.9840625,
+   "minimal_cover_order": 5,
+   "subset_bomb_indices": [
+    3,
+    6,
+    7,
+    9,
+    12
+   ],
+   "meaning": "At this instant the listed balls are a minimum cover of the target surface: together they cover it, and every proper subset fails."
+  }
+ }
+}

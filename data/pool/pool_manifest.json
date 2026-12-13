@@ -1,0 +1,80 @@
+{
+ "schema": "tsa.pool_manifest.v1",
+ "artifact": "data/pool/l1_plans.json.gz",
+ "artifact_sha256": "d870b964bad3fec6923d4194cc566ee04337ed021f06ab0cdb11bf04c32ffb62",
+ "artifact_bytes": 656511,
+ "format": "gzip-compressed JSON Lines, one platform-level candidate per line",
+ "record_fields": [
+  "uav",
+  "theta",
+  "v",
+  "bombs",
+  "im",
+  "imlen"
+ ],
+ "records_total": 25000,
+ "records_per_platform": 5000,
+ "platforms": [
+  "FY1",
+  "FY2",
+  "FY3",
+  "FY4",
+  "FY5"
+ ],
+ "time_unit": "second",
+ "window_quantisation": 0.00048828125,
+ "window_quantisation_note": "Stored windows live on a 5e-4 s scan grid with 1e-5 s bisection endpoints; re-evaluating a stored record with the analytic kernel reproduces it to within 5.6e-5 s, which is the quantisation floor of that grid and not a discrepancy in the physics.",
+ "rebuild": {
+  "script": "scripts/build_pool.py",
+  "elapsed_seconds_on_32_threads": 173.88,
+  "breakdown_seconds": {
+   "single_bomb_scan": 52.92,
+   "platform_level_selection": 120.96
+  },
+  "reproducibility": "A rebuild re-derives platform-level plans from a documented heading/speed/drop/delay grid and a deterministic selection rule. It does NOT reproduce the frozen artefact: the grid is coarser and the selection quota differs, so the record count is not 25,000 and minutes differ. Numeric regression always reads the frozen artefact; the rebuild exists to show how such a pool is constructed, not to regenerate these numbers.",
+  "invocation": "python3 scripts/build_pool.py",
+  "quick_invocation": "python3 scripts/build_pool.py --quick",
+  "yields_frozen_record_count": false
+ },
+ "source_library_statistics": {
+  "file": "pool_lossless.csv",
+  "records": 251484,
+  "mean_duration_s": 2.646378145870115,
+  "median_duration_s": 2.555938,
+  "max_duration_s": 4.587437,
+  "count_at_least_5_s": 0,
+  "note": "Single-bomb, lossless library used upstream of the platform-level pool; not shipped."
+ },
+ "excluded_upstream_artifacts": [
+  {
+   "file": "candidate_pool.csv",
+   "records": 323424,
+   "bytes": 27494439,
+   "reason": "raw pre-compression scan; reproducible from the scanner, not needed at runtime"
+  },
+  {
+   "file": "pool_lossless.csv",
+   "records": 251484,
+   "bytes": 21403088,
+   "reason": "single-bomb library; the shipped pool already contains the selected platform plans"
+  },
+  {
+   "file": "bomb_table.csv",
+   "records": 251475,
+   "bytes": 22156995,
+   "reason": "intermediate join stage of the pool builder"
+  },
+  {
+   "file": "l1_pool.csv",
+   "records": 25000,
+   "bytes": 3795872,
+   "reason": "human-readable twin of the shipped pool; fully derivable from it"
+  },
+  {
+   "file": "full_raw_cache",
+   "bytes": 72280000,
+   "approx": true,
+   "reason": "combined 72.28 MB upstream cache, above the release budget and not runtime input"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "tsa.proxy_ladder_expected.v1",
+ "K": 200,
+ "note": "Stored-window proxy ladder over the shipped platform-level pool. Each stage is the mean over the three frozen seed orders, which is what the paper's section reports; per-seed values are printed by the gate. J is a sum of time-interval unions in seconds: a search proxy, never the surface-cover objective.",
+ "stages": {
+  "S0_own_total": {
+   "J_s": 40.045002,
+   "evals": 1,
+   "seeds": 3
+  },
+  "S1_union_greedy": {
+   "J_s": 44.618085,
+   "evals": 1001,
+   "seeds": 3
+  },
+  "S2_one_opt": {
+   "J_s": 46.030791,
+   "evals": 2991,
+   "seeds": 3
+  },
+  "S3_two_opt": {
+   "J_s": 46.169313,
+   "evals": 44400,
+   "seeds": 3
+  }
+ },
+ "hierarchical": {
+  "J_s": 46.132625,
+  "evaluations": 65329
+ },
+ "assembled_T_full_medium_s": 46.601484375,
+ "assembled_plan_note": "Physical re-evaluation of the assembled 15-bomb plan at the medium tier. It sits well below the published main-scheme values because the pool plan maximises stored windows, not the surface-cover objective.",
+ "ladder_seed_orders": [
+  [
+   2,
+   4,
+   3,
+   1,
+   0
+  ],
+  [
+   4,
+   3,
+   1,
+   2,
+   0
+  ],
+  [
+   3,
+   2,
+   4,
+   1,
+   0
+  ]
+ ],
+ "seed_note": "Seed orders are recorded explicitly rather than drawn from a random number generator, so the run is identical on every machine and Python version."
+}

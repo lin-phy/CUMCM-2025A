@@ -1,0 +1,56 @@
+{
+ "schema": "tsa.benchmarks_index.v1",
+ "note": "Third-party repositories are referenced by URL and verified commit hash; no third-party source code is vendored or redistributed. Only the published 40-dimensional numerical decision vectors are recorded under data/solutions/ for unified first-order re-evaluation.",
+ "metric": {
+  "name": "sum_per_target_union",
+  "scope": "first-order single-ball union only",
+  "kernel": "finite-segment exact two-disk analytic",
+  "not_comparable_with": "T_full (multi-ball minimal cover order)"
+ },
+ "entries": [
+  {
+   "id": "B1",
+   "author": "xyc2718",
+   "repository": "https://github.com/xyc2718/CUMCM_2025A_UAV_Smoke_Screen_Strategy",
+   "commit": "44e4d82b3cb9d1cf6dcf46fbee2bb029555ea443",
+   "unified_total_s": 37.260114106,
+   "author_reported_s": 38.628884858993864,
+   "author_statistic": "per-point union over 25 target points, 10k uniform time grid",
+   "parameter_completeness": "complete",
+   "redistribution_scope": "numerical decision vector only (no upstream source code included)"
+  },
+  {
+   "id": "B2",
+   "author": "RenxuLogan",
+   "repository": "https://github.com/RenxuLogan/MCM2025-A",
+   "commit": "98cfb188fc26d8e0e193e866c2957ddd4a35cd5b",
+   "unified_total_s": 24.039016683,
+   "author_reported_s": 23.8,
+   "author_statistic": "18 key points plus closed segment",
+   "parameter_completeness": "complete",
+   "redistribution_scope": "numerical decision vector only (no upstream source code included)"
+  },
+  {
+   "id": "B3",
+   "author": "Nahuyiur",
+   "repository": "https://github.com/Nahuyiur/2025-China-Undergraduate-Mathematical-Contest-in-Modeling",
+   "commit": "c0547cb8b404111176e96b508680e6deebd17b49",
+   "unified_total_s": 22.54121875,
+   "author_reported_s": 23.0,
+   "author_statistic": "sampled strict occlusion",
+   "parameter_completeness": "complete",
+   "redistribution_scope": "numerical decision vector only (no upstream source code included)"
+  },
+  {
+   "id": "B4",
+   "author": "lugushiminchao",
+   "repository": "https://github.com/lugushiminchao/CUMCM-2025-A-Smoke-Screen",
+   "commit": "3019bfffd6d21a9c147505c6ff38e0b648abc1c8",
+   "unified_total_s": 21.978578125,
+   "author_reported_s": 21.980760781,
+   "author_statistic": "537-point sampled strict full occlusion",
+   "parameter_completeness": "complete",
+   "redistribution_scope": "numerical decision vector only (no upstream source code included)"
+  }
+ ]
+}

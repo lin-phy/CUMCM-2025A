@@ -1,0 +1,152 @@
+{
+ "schema": "tsa.solution.v1",
+ "id": "B4",
+ "label": "public baseline candidate B4",
+ "source_repository": "https://github.com/lugushiminchao/CUMCM-2025-A-Smoke-Screen",
+ "source_commit": "3019bfffd6d21a9c147505c6ff38e0b648abc1c8",
+ "source_author": "lugushiminchao",
+ "scenario_ref": "configs/problem_params.json",
+ "decision_vector": [
+  179.64747891649884,
+  293.6618167855297,
+  86.80310596231972,
+  237.6055976407524,
+  116.37753910706417,
+  139.99828,
+  140.0,
+  133.4,
+  81.6,
+  140.0,
+  0.003,
+  3.702,
+  5.569,
+  5.767995934019878,
+  6.867995934019878,
+  24.29,
+  12.54,
+  11.808152214609857,
+  3.611,
+  5.337,
+  6.041,
+  1.7598395271451424,
+  0.7598395271451424,
+  0.3,
+  11.86,
+  1.0403723078137124
+ ],
+ "decision_vector_layout": [
+  "theta_deg[platforms in file order]",
+  "v_mps[platforms in file order]",
+  "t_d_s[bombs sorted by (platform, index)]",
+  "t_f_s[bombs sorted by (platform, index)]"
+ ],
+ "uavs": [
+  {
+   "id": "FY1",
+   "start_m": [
+    17800,
+    0,
+    1800
+   ],
+   "theta_deg": 179.64747891649884,
+   "v_mps": 139.99828
+  },
+  {
+   "id": "FY2",
+   "start_m": [
+    12000,
+    1400,
+    1400
+   ],
+   "theta_deg": 293.6618167855297,
+   "v_mps": 140.0
+  },
+  {
+   "id": "FY3",
+   "start_m": [
+    6000,
+    -3000,
+    700
+   ],
+   "theta_deg": 86.80310596231972,
+   "v_mps": 133.4
+  },
+  {
+   "id": "FY4",
+   "start_m": [
+    11000,
+    2000,
+    1800
+   ],
+   "theta_deg": 237.6055976407524,
+   "v_mps": 81.6
+  },
+  {
+   "id": "FY5",
+   "start_m": [
+    13000,
+    -2000,
+    1300
+   ],
+   "theta_deg": 116.37753910706417,
+   "v_mps": 140.0
+  }
+ ],
+ "bombs": [
+  {
+   "uav": "FY1",
+   "index": 1,
+   "t_d": 0.003,
+   "t_f": 3.611
+  },
+  {
+   "uav": "FY1",
+   "index": 2,
+   "t_d": 3.702,
+   "t_f": 5.337
+  },
+  {
+   "uav": "FY1",
+   "index": 3,
+   "t_d": 5.569,
+   "t_f": 6.041
+  },
+  {
+   "uav": "FY2",
+   "index": 1,
+   "t_d": 5.767995934019878,
+   "t_f": 1.7598395271451424
+  },
+  {
+   "uav": "FY2",
+   "index": 2,
+   "t_d": 6.867995934019878,
+   "t_f": 0.7598395271451424
+  },
+  {
+   "uav": "FY3",
+   "index": 1,
+   "t_d": 24.29,
+   "t_f": 0.3
+  },
+  {
+   "uav": "FY4",
+   "index": 1,
+   "t_d": 12.54,
+   "t_f": 11.86
+  },
+  {
+   "uav": "FY5",
+   "index": 1,
+   "t_d": 11.808152214609857,
+   "t_f": 1.0403723078137124
+  }
+ ],
+ "provenance": {
+  "source_plan_file": "verify_input.csv",
+  "source_plan_sha256": "b246a640ed4302aa3256b561e36ea4dd15eb599704c38baaa90ea8e28fb8c7d6",
+  "third_party_source_bundled": false
+ },
+ "note": "537-point sampled strict occlusion in the original, exact two-disk kernel here",
+ "decision_vector_dimension": 26
+}

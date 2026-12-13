@@ -1,0 +1,208 @@
+{
+ "schema": "tsa.solution.v1",
+ "id": "B3",
+ "label": "public baseline candidate B3",
+ "source_repository": "https://github.com/Nahuyiur/2025-China-Undergraduate-Mathematical-Contest-in-Modeling",
+ "source_commit": "c0547cb8b404111176e96b508680e6deebd17b49",
+ "source_author": "Nahuyiur",
+ "scenario_ref": "configs/problem_params.json",
+ "decision_vector": [
+  6.9,
+  -68.3,
+  75.0,
+  -162.6,
+  95.7,
+  116.7,
+  136.5,
+  127.7,
+  72.3,
+  136.2,
+  0.0,
+  1.0,
+  2.3,
+  6.7,
+  7.7,
+  19.7,
+  4.7,
+  13.9,
+  23.9,
+  6.2,
+  11.6,
+  23.0,
+  5.2,
+  13.5,
+  14.6,
+  0.1,
+  0.1,
+  1.5,
+  1.0,
+  0.1,
+  0.1,
+  0.2,
+  1.5,
+  1.1,
+  1.0,
+  1.5,
+  1.6,
+  0.2,
+  1.4,
+  0.2
+ ],
+ "decision_vector_layout": [
+  "theta_deg[platforms in file order]",
+  "v_mps[platforms in file order]",
+  "t_d_s[bombs sorted by (platform, index)]",
+  "t_f_s[bombs sorted by (platform, index)]"
+ ],
+ "uavs": [
+  {
+   "id": "FY1",
+   "start_m": [
+    17800,
+    0,
+    1800
+   ],
+   "theta_deg": 6.9,
+   "v_mps": 116.7
+  },
+  {
+   "id": "FY2",
+   "start_m": [
+    12000,
+    1400,
+    1400
+   ],
+   "theta_deg": -68.3,
+   "v_mps": 136.5
+  },
+  {
+   "id": "FY3",
+   "start_m": [
+    6000,
+    -3000,
+    700
+   ],
+   "theta_deg": 75.0,
+   "v_mps": 127.7
+  },
+  {
+   "id": "FY4",
+   "start_m": [
+    11000,
+    2000,
+    1800
+   ],
+   "theta_deg": -162.6,
+   "v_mps": 72.3
+  },
+  {
+   "id": "FY5",
+   "start_m": [
+    13000,
+    -2000,
+    1300
+   ],
+   "theta_deg": 95.7,
+   "v_mps": 136.2
+  }
+ ],
+ "bombs": [
+  {
+   "uav": "FY1",
+   "index": 1,
+   "t_d": 0.0,
+   "t_f": 0.1
+  },
+  {
+   "uav": "FY1",
+   "index": 2,
+   "t_d": 1.0,
+   "t_f": 0.1
+  },
+  {
+   "uav": "FY1",
+   "index": 3,
+   "t_d": 2.3,
+   "t_f": 1.5
+  },
+  {
+   "uav": "FY2",
+   "index": 1,
+   "t_d": 6.7,
+   "t_f": 1.0
+  },
+  {
+   "uav": "FY2",
+   "index": 2,
+   "t_d": 7.7,
+   "t_f": 0.1
+  },
+  {
+   "uav": "FY2",
+   "index": 3,
+   "t_d": 19.7,
+   "t_f": 0.1
+  },
+  {
+   "uav": "FY3",
+   "index": 1,
+   "t_d": 4.7,
+   "t_f": 0.2
+  },
+  {
+   "uav": "FY3",
+   "index": 2,
+   "t_d": 13.9,
+   "t_f": 1.5
+  },
+  {
+   "uav": "FY3",
+   "index": 3,
+   "t_d": 23.9,
+   "t_f": 1.1
+  },
+  {
+   "uav": "FY4",
+   "index": 1,
+   "t_d": 6.2,
+   "t_f": 1.0
+  },
+  {
+   "uav": "FY4",
+   "index": 2,
+   "t_d": 11.6,
+   "t_f": 1.5
+  },
+  {
+   "uav": "FY4",
+   "index": 3,
+   "t_d": 23.0,
+   "t_f": 1.6
+  },
+  {
+   "uav": "FY5",
+   "index": 1,
+   "t_d": 5.2,
+   "t_f": 0.2
+  },
+  {
+   "uav": "FY5",
+   "index": 2,
+   "t_d": 13.5,
+   "t_f": 1.4
+  },
+  {
+   "uav": "FY5",
+   "index": 3,
+   "t_d": 14.6,
+   "t_f": 0.2
+  }
+ ],
+ "provenance": {
+  "source_plan_file": "verify_input.csv",
+  "source_plan_sha256": "d43f679371e3cce66d3b5e030c5341e82f28749adfc460f1357afcf3534901fb",
+  "third_party_source_bundled": false
+ },
+ "note": "author-reported 23.0 s; local unified re-evaluation below it",
+ "decision_vector_dimension": 40
+}
